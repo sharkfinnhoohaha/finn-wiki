@@ -1,5 +1,5 @@
 ---
-attention: 109.2
+attention: 106.7
 title: "Pier and Point — Execution Map"
 type: business
 status: active
