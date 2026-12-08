@@ -1,5 +1,5 @@
 ---
-attention: 535.4
+attention: 523.2
 title: "Ventura Forward"
 type: client
 status: active
