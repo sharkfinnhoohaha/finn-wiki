@@ -8,7 +8,7 @@
   "last_git": "never"
  },
  "ventura-forward": {
-  "score": 466.1,
+  "score": 455.4,
   "commits": 205,
   "prs": 0,
   "mentions": 0,
@@ -19,7 +19,7 @@
   "last_git": "2026-11-30"
  },
  "pier-and-point": {
-  "score": 92.9,
+  "score": 90.7,
   "commits": 35,
   "prs": 6,
   "mentions": 0,
@@ -49,14 +49,14 @@
   "last_git": "2026-08-14"
  },
  "finn-wiki-ingest": {
-  "score": 378.2,
+  "score": 387.0,
   "commits": 129,
   "prs": 0,
   "mentions": 0,
   "repos": [
    "Finn-Wiki"
   ],
-  "last_git": "2026-12-11"
+  "last_git": "2026-12-12"
  },
  "hermes-webhook-setup": {
   "score": 0.0,
