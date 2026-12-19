@@ -1,5 +1,5 @@
 ---
-attention: 82.7
+attention: 120.0
 title: "Pier and Point — Monetization & Roadmap"
 type: business
 status: active
