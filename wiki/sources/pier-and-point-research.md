@@ -1,5 +1,5 @@
 ---
-attention: 120.0
+attention: 117.3
 title: "Pier and Point — Research Report"
 type: source
 tags: [source, deep-research, ventura, hyperlocal-news, ai-newsroom, overlook-strategy]
