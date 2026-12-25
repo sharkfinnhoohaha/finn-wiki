@@ -7,13 +7,13 @@ tags:
 - template
 - superseded
 created: 2026-04-24
-updated: '2026-12-24'
+updated: '2026-12-25'
 weight: low
 node_size: 2
 sources:
 - overlook-strategy-admin-client-template-ovlk
 - cc-batch-a
-last_touched: '2026-12-24'
+last_touched: '2026-12-25'
 next_action: Onboarding Flow Ovlk.works
 blocker: ''
 --- life-os-daily contract ---
