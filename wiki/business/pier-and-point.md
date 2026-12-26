@@ -1,5 +1,5 @@
 ---
-attention: 104.5
+attention: 102.1
 title: "Pier and Point"
 type: business
 status: active
