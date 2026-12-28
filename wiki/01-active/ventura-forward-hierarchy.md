@@ -1,5 +1,5 @@
 ---
-attention: 315.9
+attention: 308.7
 entity_role: active-focus
 parent: ventura-forward
 updated: 2026-09-09
