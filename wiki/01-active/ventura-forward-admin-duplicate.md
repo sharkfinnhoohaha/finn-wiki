@@ -1,5 +1,5 @@
 ---
-attention: 308.7
+attention: 301.6
 title: "ventura-forward-admin-client-web-app (duplicate)"
 type: project
 status: dormant
