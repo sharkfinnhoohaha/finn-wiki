@@ -1,10 +1,10 @@
 # Attention Report — auto-generated
 
-_Generated 2026-12-28 22:30 by attention-score.py (90d window, git x3, PR x2, mentions x1, 30d half-life decay)_
+_Generated 2026-12-29 22:30 by attention-score.py (90d window, git x3, PR x2, mentions x1, 30d half-life decay)_
 
-- **finn-wiki-ingest**: 393.0  (commits 131, PRs 0, mentions 0, last git 2026-12-27)
-- **ventura-forward**: 301.6  (commits 192, PRs 0, mentions 0, last git 2026-11-30)
-- **pier-and-point**: 95.2  (commits 36, PRs 6, mentions 0, last git 2026-12-18)
+- **finn-wiki-ingest**: 390.0  (commits 130, PRs 0, mentions 0, last git 2026-12-28)
+- **ventura-forward**: 290.1  (commits 189, PRs 0, mentions 0, last git 2026-11-30)
+- **pier-and-point**: 93.1  (commits 36, PRs 6, mentions 0, last git 2026-12-18)
 - **cbs**: 0.0  (commits 0, PRs 0, mentions 0, last git never)
 - **metacheck**: 0.0  (commits 0, PRs 0, mentions 0, last git 2026-07-08)
 - **starcommand**: 0.0  (commits 0, PRs 0, mentions 0, last git 2026-08-14)
